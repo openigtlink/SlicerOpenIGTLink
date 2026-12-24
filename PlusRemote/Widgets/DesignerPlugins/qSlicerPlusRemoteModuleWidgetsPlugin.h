@@ -35,9 +35,7 @@ class Q_SLICER_MODULE_PLUSREMOTE_WIDGETS_PLUGINS_EXPORT qSlicerPlusRemoteModuleW
   , public QDesignerCustomWidgetCollectionInterface
 {
   Q_OBJECT
-#ifdef Slicer_HAVE_QT5
   Q_PLUGIN_METADATA(IID "org.qt-project.Qt.QDesignerCustomWidgetCollectionInterface")
-#endif
   Q_INTERFACES(QDesignerCustomWidgetCollectionInterface);
 
 public:
